@@ -1,0 +1,33 @@
+[
+  {
+    "campaign_id": "campaign_unknown_20251003_155017",
+    "property_id": "unknown",
+    "campaign_type": "launch",
+    "budget": 2000.0,
+    "duration_days": 30,
+    "target_channels": [
+      "online",
+      "social_media"
+    ],
+    "strategy": "Aggressive launch campaign to maximize initial exposure",
+    "budget_allocation": {
+      "online_ads": 800.0,
+      "social_media": 600.0,
+      "print_ads": 400.0,
+      "events": 200.0
+    },
+    "content_plan": {
+      "photos": "Professional property photography",
+      "virtual_tour": "360-degree virtual tour",
+      "video": "Property showcase video",
+      "social_posts": "30 social media posts",
+      "email_blasts": "4 email campaigns"
+    },
+    "start_date": "2025-10-03T15:50:17.804395",
+    "end_date": "2025-11-02T15:50:17.804395",
+    "status": "active",
+    "id": "280b60d5-2773-4b5e-8f55-c443d153dcdc",
+    "created_at": "2025-10-03T15:50:17.805238",
+    "updated_at": "2025-10-03T15:50:17.805248"
+  }
+]

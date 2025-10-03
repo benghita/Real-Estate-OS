@@ -1,0 +1,16 @@
+[project]
+name = "real-estate-os"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "agno>=0.1.0",
+    "googlesearch-python>=1.2.3",
+    "duckduckgo-search>=3.9.6",
+    "lancedb>=0.25.1",
+    "pypdf>=6.1.1",
+    "pycountry>=24.6.1",
+    "pandas>=2.3.3",
+]

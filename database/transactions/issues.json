@@ -1,0 +1,20 @@
+[
+  {
+    "issue_id": "issue_txn_123_20251003_155329",
+    "transaction_id": "txn_123",
+    "issue_type": "Financing",
+    "description": "Loan approval is delayed",
+    "priority": "high",
+    "assigned_to": "system",
+    "status": "open",
+    "resolution_steps": [
+      "Identify missing documents",
+      "Request documents from parties",
+      "Review document completeness",
+      "Update transaction records"
+    ],
+    "created_at": "2025-10-03T15:53:29.492528",
+    "id": "5fa54f36-4216-46a1-8583-6c6caa53ad7a",
+    "updated_at": "2025-10-03T15:53:29.492535"
+  }
+]

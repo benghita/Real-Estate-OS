@@ -1,0 +1,30 @@
+[
+  {
+    "listing_id": "listing_unknown_20251003_155024",
+    "property_id": "unknown",
+    "listing_type": "sale",
+    "content": "Property for Sale\n\n📍 N/A\n💰 $0\n🏠 0 bed, 0 bath\n📐 0 sq ft\n\nBeautiful property in excellent condition. \nPerfect for general buyers.\nDon't miss this opportunity!\n\nContact us for more information and to schedule a viewing.",
+    "marketing_channels": [
+      "website",
+      "mls",
+      "social_media"
+    ],
+    "target_audience": "general",
+    "marketing_assets": {
+      "photos": "Property photos for N/A",
+      "virtual_tour": "Virtual tour link for N/A",
+      "floor_plan": "Floor plan for N/A",
+      "video": "Property video for N/A"
+    },
+    "pricing_strategy": {
+      "list_price": 0,
+      "price_per_sqft": 0.0,
+      "market_position": "competitive",
+      "negotiation_room": "5-10%"
+    },
+    "status": "active",
+    "created_at": "2025-10-03T15:50:24.353834",
+    "id": "542204c9-afd2-4cda-a609-72c9e5b6b66d",
+    "updated_at": "2025-10-03T15:50:24.353846"
+  }
+]
